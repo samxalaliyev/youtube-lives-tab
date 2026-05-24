@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Subscriptions Live Tab",
+  "description": "YouTube sayfasına abone olduğun kanalların canlı yayınlarını gösteren bir bölüm ekler, API anahtarı gerekmez.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
